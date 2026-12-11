@@ -1,7 +1,8 @@
 <!-- ===================== HEADER ===================== -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=230&section=header&text=Ayush%20Gupta&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Generative%20AI%20%26%20Machine%20Learning%20Engineer&descSize=20&descAlignY=60" width="100%" />
+<h1>Ayush Gupta</h1>
+<h3>Generative AI &amp; Machine Learning Engineer</h3>
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3200&pause=900&color=00D4FF&center=true&vCenter=true&width=760&lines=Building+RAG+systems+with+long-term+memory;LLMOps+%E2%80%A2+Langfuse+%E2%80%A2+RAGAS+%E2%80%A2+Evaluation;%F0%9F%A5%88+Smart+India+Hackathon+2025+National+Runner-Up;Open+to+Generative+AI+%2F+ML+Engineering+internships" alt="Typing SVG" />
@@ -196,7 +197,7 @@ flowchart LR
 <div align="center">
 
 <img height="180" src="https://github-readme-stats.vercel.app/api?username=Ayushvir018&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&rank_icon=github&bg_color=0D1117" alt="GitHub Stats" />
-<img height="180" src="https://github-readme-streak-stats.herokuapp.com/?user=Ayushvir018&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" />
+<img height="180" src="https://streak-stats.demolab.com/?user=Ayushvir018&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" />
 
 ![Public Repos](https://img.shields.io/badge/dynamic/json?style=for-the-badge&color=0e75b6&label=Public%20Repos&query=public_repos&url=https%3A%2F%2Fapi.github.com%2Fusers%2FAyushvir018&logo=github)
 ![Followers](https://img.shields.io/github/followers/Ayushvir018?style=for-the-badge&color=0e75b6)
@@ -247,6 +248,5 @@ I'm looking for a **Generative AI / ML Engineering internship**, and I'm always 
 
 ⭐ *If you like what you see, drop a star on my repos!* ⭐
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" width="100%" />
 
 </div>
